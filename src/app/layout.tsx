@@ -29,8 +29,10 @@ export default function RootLayout({
       <head>
         <script
           defer
-          src="https://umami.greenlightbase.com/script.js"
+          src="https://umami.greenlightbase.com/m.js"
           data-website-id="1b54be7f-0e7b-4ad5-b23b-1857a1a6ba52"
+          data-errors="true"
+          data-performance="true"
         />
       </head>
       <body
